@@ -1,0 +1,188 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #e6c9f5, #cdb4f6);
+  font-family: "Poppins", sans-serif;
+}
+
+/* Main card */
+.app {
+  background: #efe4fb;
+  padding: 35px;
+  border-radius: 30px;
+  width: 90%;
+  max-width: 520px;
+  text-align: center;
+  box-shadow: 0 25px 50px rgba(0,0,0,0.25);
+}
+
+/* Headings */
+h1 {
+  margin-bottom: 20px;
+  color: #333;
+}
+
+h3 {
+  margin: 18px 0 10px;
+  color: #444;
+}
+
+/* Input */
+input {
+  width: 100%;
+  padding: 14px;
+  border-radius: 20px;
+  border: none;
+  outline: none;
+  font-size: 16px;
+  margin-bottom: 18px;
+  box-shadow: inset 0 4px 8px rgba(0,0,0,0.15);
+}
+
+/* Color picker */
+.color-picker {
+  display: flex;
+  justify-content: center;
+  gap: 16px;
+  margin-bottom: 20px;
+}
+
+.color {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  cursor: pointer;
+  border: 3px solid white;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.color:hover {
+  transform: scale(1.25);
+  box-shadow: 0 0 10px rgba(0,0,0,0.4);
+}
+
+/* TRUE COLORS */
+.green { background: #4CAF50; }
+.black { background: #000000; }
+.red   { background: #ff5e5e; }
+.blue  { background: #4d96ff; }
+.purple{ background: #b76cff; }
+
+/* Shape buttons */
+.shape-buttons {
+  display: flex;
+  justify-content: center;
+  gap: 28px;
+  margin-bottom: 20px;
+}
+
+/* Common shape button */
+.btn {
+  cursor: pointer;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* Hover */
+.btn:hover {
+  transform: scale(1.2);
+  box-shadow: 0 10px 20px rgba(0,0,0,0.35);
+}
+
+/* SHAPE BUTTONS (VISIBLE FIX) */
+.btn.square {
+  width: 46px;
+  height: 46px;
+  background: #666;
+}
+
+.btn.rectangle {
+  width: 78px;
+  height: 42px;
+  background: #777;
+}
+
+.btn.circle {
+  width: 46px;
+  height: 46px;
+  background: #888;
+  border-radius: 50%;
+}
+
+.btn.triangle {
+  width: 0;
+  height: 0;
+  border-left: 24px solid transparent;
+  border-right: 24px solid transparent;
+  border-bottom: 44px solid #777;
+}
+
+/* Output area */
+#output {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  justify-content: center;
+  margin-top: 10px;
+}
+
+/* Output shapes */
+.shape {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #fff;
+  font-weight: bold;
+  animation: pop 0.35s ease;
+}
+
+/* Output sizes */
+.square.shape {
+  width: 62px;
+  height: 62px;
+}
+
+.rectangle.shape {
+  width: 92px;
+  height: 52px;
+}
+
+.circle.shape {
+  width: 62px;
+  height: 62px;
+  border-radius: 50%;
+}
+
+/* Triangle output */
+.triangle.shape {
+  width: 0;
+  height: 0;
+  border-left: 31px solid transparent;
+  border-right: 31px solid transparent;
+  border-bottom: 62px solid;
+  position: relative;
+}
+
+.triangle span {
+  position: absolute;
+  top: 24px;
+  left: -6px;
+}
+
+/* Pop animation */
+@keyframes pop {
+  from {
+    transform: scale(0);
+    opacity: 0;
+  }
+  to {
+    transform: scale(1);
+    opacity: 1;
+  }
+}

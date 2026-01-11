@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Shape Generator</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="app">
+    <h1>🎨 Shape Generator</h1>
+
+    <input type="number" id="numInput" placeholder="How many shapes?">
+
+    <h3>Pick a Color</h3>
+    <div class="color-picker">
+      <span class="color green" onclick="selectColor('#4CAF50')"></span>
+      <span class="color black" onclick="selectColor('#000000')"></span>
+      <span class="color red" onclick="selectColor('#ff5252')"></span>
+      <span class="color blue" onclick="selectColor('#2196F3')"></span>
+      <span class="color purple" onclick="selectColor('#9c27b0')"></span>
+    </div>
+
+    <h3>Select Shape</h3>
+    <div class="shape-buttons">
+      <div class="btn square" onclick="createShape('square')"></div>
+      <div class="btn rectangle" onclick="createShape('rectangle')"></div>
+      <div class="btn circle" onclick="createShape('circle')"></div>
+      <div class="btn triangle" onclick="createShape('triangle')"></div>
+    </div>
+
+    <h3>Output</h3>
+    <div id="output"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
